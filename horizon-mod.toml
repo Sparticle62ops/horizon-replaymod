@@ -14,14 +14,15 @@ mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
 
 
 
-## Gaps (mod API 0.2)
-
-- **Packet interception** (`recording`, `sender`, `processing`, `sync`): capturing a live
-  session into a `.mcpr` and replaying packets back needs a client-side hook into the
-  connection's packet stream, both directions. Without it the sender/processing/sync logic
-  runs over the ported data model only.
-- **Camera entity control** (`playback`, `camera`): playback drives a spectator camera
-  entity; the mod API exposes no camera or spectator-gamemode control to mods.
-- **Path-preview rendering** (`preview`): upstream draws sampled camera-path points with
-  GL; the mod API has no client render hook, so the port produces the point/color plan
-  headless and needs a world-render seam to draw it.
+# ## Gaps (mod API 0.2)
+# 
+# - **Packet interception** (`recording`, `sender`, `processing`, `sync`): capturing a live
+#   session into a `.mcpr` and replaying packets back needs a client-side hook into the
+#   connection's packet stream, both directions. Without it the sender/processing/sync logic
+#   runs over the ported data model only.
+# - **Camera entity control** (`playback`, `camera`): playback drives a spectator camera
+#   entity; the mod API exposes no camera or spectator-gamemode control to mods.
+# - **Path-preview rendering** (`preview`): upstream draws sampled camera-path points with
+#   GL; the mod API has no client render hook, so the port produces the point/color plan
+#   headless and needs a world-render seam to draw it.
+# 
